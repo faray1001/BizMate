@@ -92,3 +92,5 @@ app.post("/api/chat", async (req, res) => {
 app.listen(PORT, () => {
   console.log(`✅ Coding Assistant server jalan di http://localhost:${PORT}`);
 });
+
+module.exports = app;
