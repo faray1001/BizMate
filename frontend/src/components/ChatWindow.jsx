@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import MessageBubble from "./MessageBubble";
 import Composer from "./Composer";
 import StatusBadge from "./StatusBadge";
-import ProcessingIndicator from "./ProcessingIndicator";
+import ProcessingIndicator from "./Processingindicator";
 import Sidebar from "./Sidebar";
 import { sendChatMessage } from "../services/chatService";
 import {
